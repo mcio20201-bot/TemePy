@@ -1,0 +1,18 @@
+Def text_articol_modifica(text):
+
+  #imparte textul in doua parti egale
+  I = len (text) // 2
+  Part1 = text[:i]
+  Part2 = text[i:]
+
+  #modifica prima parte
+  #Schimba toate  literele in majuscule
+  #Elimina spatiile de la inceput si sfarsit
+  Modifica_part1 = part1.upper().strip()
+  #3.	# Modifica a doua parte
+	Part2_invers = part2[::-1]
+	Part2_majuscula = part2_invers[0].upper()
+	Part2_fara_punctuatie = str.replace(“[.,!?”, “”, part2_majuscula)
+
+  text_nou = modifica_part1 + part2_fara_punctuatie
+  print(text_nou)
